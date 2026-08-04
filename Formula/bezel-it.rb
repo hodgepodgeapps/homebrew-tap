@@ -1,9 +1,9 @@
 class BezelIt < Formula
   desc "Add bezels to Apple device screenshots and videos"
   homepage "https://www.bezel-it.com"
-  url "https://github.com/hodgepodgeapps/bezel-it-cli/releases/download/v2.6.0/bezelit-macos.zip"
-  sha256 "ff519d6aab126260171afbd31b89a05a0de2db68bf6300e8f4fcbb75a63537b6"
-  version "2.6.0"
+  url "https://github.com/hodgepodgeapps/bezel-it-cli/releases/download/v2.7.0/bezelit-macos.zip"
+  sha256 "f7012f91eaea6d5dea66291f622c275dadf30e30a5ab3e36d87d81c46b904a9e"
+  version "2.7.0"
 
   depends_on arch: :arm64
   depends_on macos: :tahoe
